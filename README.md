@@ -1,5 +1,7 @@
 # Constructive Analysis in Lean 4
 
+[![Lean CI](https://github.com/Eloitor/Constructive-Analysis-in-Lean4/actions/workflows/lean-build.yml/badge.svg)](https://github.com/Eloitor/Constructive-Analysis-in-Lean4/actions/workflows/lean-build.yml)
+
 Port to **Lean 4 / mathlib4** of the constructive (Bishop-style) construction of
 real analysis: the reals as a **quotient of regular sequences** of rationals,
 with the order and topology developed **constructively** — no axiom of choice,
