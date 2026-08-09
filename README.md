@@ -15,9 +15,15 @@ no classical logic.
 | `LimZero` | ✅ | closure of `lim_zero` under `-` |
 | `Order` | ✅ | `pos`, `non_neg` and invariance under equivalence |
 | `RayTopology` | ✅ | left-ray topology on ℤ via `TopologicalSpace.generateFrom` |
-| `Mul` | ⏳ | canonical bounds, `real.mul` |
-| `Max` | ⏳ | pointwise max |
-| `Field` | ⏳ | field structure on `real` |
+| `Mul` | ✅ | canonical bounds, `real.mul` |
+| `Max` | ✅ | pointwise max |
+| `Field` | ✅ | constructive `AddCommGroup`/`CommSemiring`/`CommRing` + inverse via apartness witness (`inv_of_witness`, `mul_inv_cancel_of_witness`, `zero_ne_one`) |
+
+All 9 modules ported — **0 `sorry`, no `Classical`, no `choice`**; `lake build`
+is green on Lean `v4.32.2` / mathlib4. The full `Field` typeclass
+instance (`a ≠ 0 → a⁻¹ * a = 1`) would require `Classical`; this is
+documented in [`Field.lean`](src/ConstructiveAnalysis/Field.lean) instead of
+being hacked in.
 
 ## Build
 
