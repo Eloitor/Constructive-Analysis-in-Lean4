@@ -1,0 +1,201 @@
+=== #mindmap_price ConstructiveAnalysis.regular_sequence.equivalent_trans in ConstructiveAnalysis.RegularSequence
+mind map price of ∀ {a b c : ConstructiveAnalysis.regular_sequence}, a.equivalent b → b.equivalent c → a.equivalent c
+proof axioms (the named proof, then outright proofs located):
+  ConstructiveAnalysis.regular_sequence.equivalent_trans: [propext, Classical.choice, Quot.sound]
+floor (principles the statement implies):
+  search null (no path located in 216 edges; depth ≤ 6, ≤ 200 statements)
+upper bounds (principles that imply the statement):
+  search null (no path located in 216 edges; depth ≤ 6, ≤ 200 statements)
+exact:
+  search null (no path located in 216 edges; depth ≤ 6, ≤ 200 statements)
+conditional floor (with side hypotheses):
+  search null (no path located in 216 edges; depth ≤ 6, ≤ 200 statements)
+conditional upper bounds (with side hypotheses):
+  search null (no path located in 216 edges; depth ≤ 6, ≤ 200 statements)
+separations (CITED, not kernel-checked):
+  11 cited entries (3 conditional) in separations; 31 unconditional non-implications between principles after closing under R1 (X → Y proved, X does not imply Z: Y does not imply Z) and R2 (X does not imply Z, W → Z proved: X does not imply W). Each conclusion rests on ONE cited entry, over that entry's base theory, plus kernel-checked chains
+  the statement does not imply (R1 through an upper bound U, since U → statement):
+    none derived (not evidence of an implication)
+  principles that do not imply the statement (R2 through a floor principle Z, since statement → Z):
+    none derived (not evidence of an implication)
+  strictly below upper bounds []; strictly above floor principles []
+  never used: a floor principle's own separations (the statement may be stronger than its floor)
+  Conditional separations: 19 between principles from 3 conditional entries; none reaches the statement
+base axioms:[propext, Quot.sound]; no matched edge was outside the base
+visited: 1 statements forward, 1 backward
+carrier (axioms of the statement's own type, not of any proof):
+  the type uses [Classical.choice] outside the base, through 6 constants:
+    ConstructiveAnalysis.regular_sequence: [Classical.choice]
+    Rat.addGroup: [Classical.choice]
+    Rat.instAdd: [Classical.choice]
+    Rat.instLattice: [Classical.choice]
+    Rat.instMul: [Classical.choice]
+    Rat.instSub: [Classical.choice]
+summary: floor none located; upper bounds none located; exact none located; CARRIER: the statement's type itself uses [Classical.choice] through 6 constants (listed above). A witness whose own statement mentions them is outside the base too, so a search null may reflect the carrier, not the statement; restating it over a carrier within the base may price it (cf. LeanMindMap/Examples/CReal.lean)
+
+=== #mindmap_price ConstructiveAnalysis.ChoiceFree.equivalent_trans in ConstructiveAnalysis.ChoiceFree.Basic
+mind map price of ∀ {a b c : ConstructiveAnalysis.ChoiceFree.regular_sequence},
+  ConstructiveAnalysis.ChoiceFree.equivalent a b →
+    ConstructiveAnalysis.ChoiceFree.equivalent b c → ConstructiveAnalysis.ChoiceFree.equivalent a c
+proof axioms (the named proof, then outright proofs located):
+  ConstructiveAnalysis.ChoiceFree.equivalent_trans: [propext, Quot.sound]
+floor (principles the statement implies):
+  search null (no path located in 239 edges; depth ≤ 6, ≤ 200 statements)
+upper bounds (principles that imply the statement):
+  search null (no path located in 239 edges; depth ≤ 6, ≤ 200 statements)
+exact:
+  search null (no path located in 239 edges; depth ≤ 6, ≤ 200 statements)
+conditional floor (with side hypotheses):
+  search null (no path located in 239 edges; depth ≤ 6, ≤ 200 statements)
+conditional upper bounds (with side hypotheses):
+  search null (no path located in 239 edges; depth ≤ 6, ≤ 200 statements)
+separations (CITED, not kernel-checked):
+  11 cited entries (3 conditional) in separations; 31 unconditional non-implications between principles after closing under R1 (X → Y proved, X does not imply Z: Y does not imply Z) and R2 (X does not imply Z, W → Z proved: X does not imply W). Each conclusion rests on ONE cited entry, over that entry's base theory, plus kernel-checked chains
+  the statement does not imply (R1 through an upper bound U, since U → statement):
+    none derived (not evidence of an implication)
+  principles that do not imply the statement (R2 through a floor principle Z, since statement → Z):
+    none derived (not evidence of an implication)
+  strictly below upper bounds []; strictly above floor principles []
+  never used: a floor principle's own separations (the statement may be stronger than its floor)
+  Conditional separations: 19 between principles from 3 conditional entries; none reaches the statement
+base axioms:[propext, Quot.sound]; no matched edge was outside the base
+visited: 1 statements forward, 1 backward
+carrier (axioms of the statement's own type, not of any proof):
+  within the base: [Quot.sound, propext]
+summary: floor none located; upper bounds none located; exact none located; carrier within the base
+
+=== #mindmap_price ConstructiveAnalysis.ChoiceFree.NonzeroApart in ConstructiveAnalysis.ChoiceFree
+mind map price of ConstructiveAnalysis.ChoiceFree.NonzeroApart
+proof axioms (the named proof, then outright proofs located):
+  search null (no path located in 267 edges; depth ≤ 6, ≤ 200 statements)
+floor (principles the statement implies):
+  MP: kernel-checked; chain axioms [Quot.sound,
+ propext]; composed term axioms [Quot.sound, propext]; chain: ConstructiveAnalysis.ChoiceFree.mp_of_apart
+  MP_or: kernel-checked; chain axioms [Quot.sound,
+ propext]; composed term axioms [Quot.sound,
+ propext]; chain: ConstructiveAnalysis.ChoiceFree.mp_of_apart → LeanMindMap.mpOr_of_mp
+upper bounds (principles that imply the statement):
+  LEM: kernel-checked; chain axioms [Quot.sound,
+ propext]; composed term axioms [Quot.sound,
+ propext]; chain: LeanMindMap.mp_of_lem → ConstructiveAnalysis.ChoiceFree.apart_of_mp
+  LPO: kernel-checked; chain axioms [Quot.sound,
+ propext]; composed term axioms [Quot.sound,
+ propext]; chain: LeanMindMap.mp_of_lpo → ConstructiveAnalysis.ChoiceFree.apart_of_mp
+  MP: kernel-checked; chain axioms [Quot.sound,
+ propext]; composed term axioms [Quot.sound, propext]; chain: ConstructiveAnalysis.ChoiceFree.apart_of_mp
+  AC_Bool: kernel-checked; chain axioms [Quot.sound,
+ propext]; composed term axioms [Quot.sound,
+ propext]; chain: LeanMindMap.lem_of_choiceBool → LeanMindMap.mp_of_lem → ConstructiveAnalysis.ChoiceFree.apart_of_mp
+exact:
+  MP: both chains and the assembled iff kernel-checked
+conditional floor (with side hypotheses):
+  LPO by LeanMindMap.lpo_of_wlpo_of_mp given [LeanMindMap.WLPO]
+conditional upper bounds (with side hypotheses):
+  [LEM, AC!_Bool] by LeanMindMap.choiceBool_of_lem_of_uniqueChoiceBool given []
+  [WLPO, MP] by LeanMindMap.lpo_of_wlpo_of_mp given []
+separations (CITED, not kernel-checked):
+  11 cited entries (3 conditional) in separations; 31 unconditional non-implications between principles after closing under R1 (X → Y proved, X does not imply Z: Y does not imply Z) and R2 (X does not imply Z, W → Z proved: X does not imply W). Each conclusion rests on ONE cited entry, over that entry's base theory, plus kernel-checked chains
+  the statement does not imply (R1 through an upper bound U, since U → statement):
+    LEM: R1 with MP → statement by ConstructiveAnalysis.ChoiceFree.apart_of_mp; MP does not imply LEM: cited entry 28ad07e25058347c (LPO does not imply LEM, Hannes Diener 2020, see below); R1 with LPO → MP by LeanMindMap.mp_of_lpo
+    WLEM: R1 with MP → statement by ConstructiveAnalysis.ChoiceFree.apart_of_mp; MP does not imply WLEM: cited entry 73e543904fc75b63 (LPO does not imply WLEM, Matt Hendtlass and Robert Lubarsky 2016, see below); R1 with LPO → MP by LeanMindMap.mp_of_lpo
+    LPO: R1 with MP → statement by ConstructiveAnalysis.ChoiceFree.apart_of_mp; MP does not imply LPO: cited entry fa3bf6edb2120eb9 (MP does not imply LLPO, Hannes Diener 2020, see below); R2 with LPO → LLPO by LeanMindMap.llpo_of_lpo
+    WLPO: R1 with MP → statement by ConstructiveAnalysis.ChoiceFree.apart_of_mp; MP does not imply WLPO: cited entry fa3bf6edb2120eb9 (MP does not imply LLPO, Hannes Diener 2020, see below); R2 with WLPO → LLPO by LeanMindMap.llpo_of_wlpo
+    LLPO: R1 with MP → statement by ConstructiveAnalysis.ChoiceFree.apart_of_mp; MP does not imply LLPO: cited entry fa3bf6edb2120eb9 (MP does not imply LLPO, Hannes Diener 2020, see below)
+    AC_Bool: R1 with MP → statement by ConstructiveAnalysis.ChoiceFree.apart_of_mp; MP does not imply AC_Bool: cited entry 28ad07e25058347c (LPO does not imply LEM, Hannes Diener 2020, see below); R1 with LPO → MP by LeanMindMap.mp_of_lpo; R2 with AC_Bool → LEM by LeanMindMap.lem_of_choiceBool
+  principles that do not imply the statement (R2 through a floor principle Z, since statement → Z):
+    WLEM: R2 with statement → MP by ConstructiveAnalysis.ChoiceFree.mp_of_apart; WLEM does not imply MP: cited entry c75c350945b8d317 (WLEM does not imply MP, Matt Hendtlass and Robert Lubarsky 2016, see below)
+    WLPO: R2 with statement → MP by ConstructiveAnalysis.ChoiceFree.mp_of_apart; WLPO does not imply MP: cited entry c75c350945b8d317 (WLEM does not imply MP, Matt Hendtlass and Robert Lubarsky 2016, see below); R1 with WLEM → WLPO by LeanMindMap.wlpo_of_wlem
+    LLPO: R2 with statement → MP by ConstructiveAnalysis.ChoiceFree.mp_of_apart; LLPO does not imply MP: cited entry c75c350945b8d317 (WLEM does not imply MP, Matt Hendtlass and Robert Lubarsky 2016, see below); R1 with WLEM → LLPO by LeanMindMap.wlpo_of_wlem → LeanMindMap.llpo_of_wlpo
+    MP_or: R2 with statement → MP by ConstructiveAnalysis.ChoiceFree.mp_of_apart; MP_or does not imply MP: cited entry c75c350945b8d317 (WLEM does not imply MP, Matt Hendtlass and Robert Lubarsky 2016, see below); R1 with WLEM → MP_or by LeanMindMap.wlpo_of_wlem → LeanMindMap.llpo_of_wlpo → LeanMindMap.mpOr_of_llpo
+  strictly below upper bounds [LEM, LPO, AC_Bool]; strictly above floor principles [MP_or]
+  strictly between MP_or and LEM
+  strictly between MP_or and LPO
+  strictly between MP_or and AC_Bool
+  exact at MP: MP is an upper bound and in the floor, so MP's separations are the statement's (listed above)
+  never used: a floor principle's own separations (the statement may be stronger than its floor)
+  Conditional separations (hold only if: unique choice (a Bool-valued set of words is equivalent to a decidable one); derived ones carry the same conditions):
+    the statement does not imply FAN_D: R1 with MP → statement by ConstructiveAnalysis.ChoiceFree.apart_of_mp; MP does not imply FAN_D: cited entry cf69c683fdb8a6ef (MP does not imply FAN_D, Hannes Diener 2020, see below)
+    the statement does not imply FAN_C: R1 with MP → statement by ConstructiveAnalysis.ChoiceFree.apart_of_mp; MP does not imply FAN_C: cited entry cf69c683fdb8a6ef (MP does not imply FAN_D, Hannes Diener 2020, see below); R2 with FAN_C → FAN_D by LeanMindMap.fanD_of_fanC
+    the statement does not imply BI_D: R1 with MP → statement by ConstructiveAnalysis.ChoiceFree.apart_of_mp; MP does not imply BI_D: cited entry cf69c683fdb8a6ef (MP does not imply FAN_D, Hannes Diener 2020, see below); R2 with BI_D → FAN_D by LeanMindMap.fanD_of_barInductionD
+  Conditional separations (hold only if: Diener page 112 inference from Kohlenbach [80], not independently checked; derived ones carry the same conditions):
+    WLPO does not imply the statement: R2 with statement → MP by ConstructiveAnalysis.ChoiceFree.mp_of_apart; WLPO does not imply MP: cited entry 388db93fe31f7299 (WLPO does not imply MP, Hannes Diener 2020, see below)
+    LLPO does not imply the statement: R2 with statement → MP by ConstructiveAnalysis.ChoiceFree.mp_of_apart; LLPO does not imply MP: cited entry 388db93fe31f7299 (WLPO does not imply MP, Hannes Diener 2020, see below); R1 with WLPO → LLPO by LeanMindMap.llpo_of_wlpo
+    MP_or does not imply the statement: R2 with statement → MP by ConstructiveAnalysis.ChoiceFree.mp_of_apart; MP_or does not imply MP: cited entry 388db93fe31f7299 (WLPO does not imply MP, Hannes Diener 2020, see below); R1 with WLPO → MP_or by LeanMindMap.llpo_of_wlpo → LeanMindMap.mpOr_of_llpo
+  cited entries used:
+    28ad07e25058347c: LPO does not imply LEM; base: BISH, read informally as in Diener section 7.1; the witness is a topological model of intuitionistic logic over a classical metatheory (section 7.2); Hannes Diener, Constructive Reverse Mathematics (2020), arXiv:1804.05495v3, version 1.3 (April 2020); originally a Habilitationsschrift, University of Siegen, 2018; located: Corollary 7.2.8, page 107 (the Sierpinski space Σ does not validate LEM but validates LPO_R), with page 106 (LPO_R implies sequential LPO); overview table in section 7.2.6, page 111, row Σ: LPO ✓, LEM ✗.
+    388db93fe31f7299: WLPO does not imply MP; base: BISH, read informally as in Diener section 7.1; Hannes Diener, Constructive Reverse Mathematics (2020), arXiv:1804.05495v3, version 1.3 (April 2020); originally a Habilitationsschrift, University of Siegen, 2018; located: Section 7.3, page 112: proof interpretations were 'used to show that WMP is not derivable [80], which implies that WLPO does not imply MP.' CONDITIONS (holds only if): Diener page 112 inference from Kohlenbach [80], not independently checked NOTES: Diener's inference from 'WMP is not derivable' to 'WLPO does not imply MP' is one line and is not justified on the page; it holds if the system of [80] validates WLPO (MP is equivalent to MP∨ plus WMP, page 110). That has not been checked against [80]. An independent sequential witness exists in X_U (not on the page): the same sequence a refutes sequential MP at ω, while X_U validates WLEM and hence sequential WLPO.
+    73e543904fc75b63: LPO does not imply WLEM; base: IZF + DC (dependent choice), as the source states it; the model is built over a classical metatheory (ZFC, page 2); Matt Hendtlass and Robert Lubarsky, Separating fragments of WLEM, LPO, and MP (2016), The Journal of Symbolic Logic 81 (2016), no. 4, pp. 1315-1343; located: Theorem 4.1, page 12 (LPO does not imply WLEM_ω), by Model 2 on the same page, in which LPO and DC hold and WLEM_ω fails; LPO is stated for binary sequences on page 2. WLEM implies WLEM_ω: Figure 1, page 4. NOTES: WLEM_ω says that among countably many pairwise incompatible propositions, some one is false. The step from WLEM is short: apply WLEM to the first proposition; if it is not false, it is not not true, and then the second, being incompatible with it, is false.
+    c75c350945b8d317: WLEM does not imply MP; base: IZF + DC (dependent choice), as the source states it; the model is built over a classical metatheory (ZFC, page 2); Matt Hendtlass and Robert Lubarsky, Separating fragments of WLEM, LPO, and MP (2016), The Journal of Symbolic Logic 81 (2016), no. 4, pp. 1315-1343; located: Theorem 5.1, page 13 (WLEM does not imply WMP), proof by Model 6, page 14: the full topological model satisfies WLEM and DC, and MP fails in it for the generic binary sequence. MP is stated for binary sequences on page 3. NOTES: The theorem is about WMP, which MP implies; page 14 also shows the failure of MP itself, directly. The source states the hypothesis of MP as 'not all terms are zero' where this repository has 'not not some term is true'; the two are equivalent for a binary sequence without any choice. The real-number form MP_R fails in the same model by Diener, Proposition 7.2.12(1), page 110.
+    cf69c683fdb8a6ef: MP does not imply FAN_D; base: BISH, read informally as in Diener section 7.1, with RUSS taken as a model; Hannes Diener, Constructive Reverse Mathematics (2020), arXiv:1804.05495v3, version 1.3 (April 2020); originally a Habilitationsschrift, University of Siegen, 2018; located: Section 7.1, page 100: 'For example MP does not imply FAN_Δ, since the first one is true in RUSS, but the second one is false.' CONDITIONS (holds only if): unique choice (a Bool-valued set of words is equivalent to a decidable one) NOTES: FAN_D here is Diener's FAN_Δ: bar and uniform bar on page 50, 'every decidable bar is uniform' on page 51, with the same domain and quantifier order. The one encoding difference: LeanMindMap.FanD takes a Bool-valued bar, where Diener's bars are decidable in the sense 'x ∈ B or x ∉ B for every x'. Diener's form implies ours using only propext, but carrying this separation onto our FanD needs the converse (ours implies Diener's), which uses unique choice. So the entry applies to LeanMindMap.FanD only over a base with unique choice; whether RUSS as Diener uses it validates unique choice is not established here (no source in hand). Checked by an independent review against Diener pages 50 and 51.
+    fa3bf6edb2120eb9: MP does not imply LLPO; base: BISH, read informally as in Diener section 7.1, with RUSS taken as a model; Hannes Diener, Constructive Reverse Mathematics (2020), arXiv:1804.05495v3, version 1.3 (April 2020); originally a Habilitationsschrift, University of Siegen, 2018; located: Section 7.1, page 100 ('Many more separations can be read off the diagram'), and the overview table in section 7.2.6, page 111, row RUSS: MP ✓, LLPO ✗.
+base axioms:[propext, Quot.sound]; matched edges NOT used (witness outside the base):
+  ConstructiveAnalysis.ChoiceFree.Compare.apart_iff.mp: uses [Classical.choice]
+  ConstructiveAnalysis.ChoiceFree.Compare.theirApart_iff_mp.mpr: uses [Classical.choice]
+  ConstructiveAnalysis.ChoiceFree.Compare.apart_iff.mpr: uses [Classical.choice]
+  ConstructiveAnalysis.ChoiceFree.Compare.theirApart_iff_mp.mp: uses [Classical.choice]
+visited: 3 statements forward, 7 backward
+carrier (axioms of the statement's own type, not of any proof):
+  within the base: [Quot.sound, propext]
+summary: floor [MP, MP_or]; upper bounds [LEM, LPO, MP, AC_Bool]; exact [MP]; carrier within the base
+
+=== every public theorem: constants through which the statement reaches Classical.choice
+ConstructiveAnalysis.isOpen_left_ray: none
+ConstructiveAnalysis.left_ray_inter: none
+ConstructiveAnalysis.max_eq: Rat.addGroup, Rat.instAdd, Rat.instDiv, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.real.add_assoc: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instAdd
+ConstructiveAnalysis.real.add_comm: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instAdd
+ConstructiveAnalysis.real.add_mul: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instAdd, ConstructiveAnalysis.real.instMul
+ConstructiveAnalysis.real.add_zero: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instAdd, ConstructiveAnalysis.real.instZero
+ConstructiveAnalysis.real.mul_add: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instAdd, ConstructiveAnalysis.real.instMul
+ConstructiveAnalysis.real.mul_assoc: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instMul
+ConstructiveAnalysis.real.mul_comm: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instMul
+ConstructiveAnalysis.real.mul_one: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instMul, ConstructiveAnalysis.real.instOne
+ConstructiveAnalysis.real.mul_zero: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instMul, ConstructiveAnalysis.real.instZero
+ConstructiveAnalysis.real.neg_add_cancel: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instAdd, ConstructiveAnalysis.real.instNeg, ConstructiveAnalysis.real.instZero
+ConstructiveAnalysis.real.one_mul: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instMul, ConstructiveAnalysis.real.instOne
+ConstructiveAnalysis.real.sub_eq_add_neg: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instAdd, ConstructiveAnalysis.real.instNeg, ConstructiveAnalysis.real.instSub
+ConstructiveAnalysis.real.zero_add: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instAdd, ConstructiveAnalysis.real.instZero
+ConstructiveAnalysis.real.zero_mul: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instMul, ConstructiveAnalysis.real.instZero
+ConstructiveAnalysis.real.zero_ne_one: ConstructiveAnalysis.real, ConstructiveAnalysis.real.instOne, ConstructiveAnalysis.real.instZero
+ConstructiveAnalysis.regular_sequence.abs_le_canonical_bound: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.canonical_bound, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.add_apply': ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instAdd, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.add_apply: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instAdd, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.add_assoc_equiv: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.add, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.add_comm_equiv: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.add, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.add_equiv_add: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.add, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.add_lim_zero: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instAdd, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.add_zero: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instAdd, ConstructiveAnalysis.regular_sequence.instZero, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.add_zero_equiv: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.add, ConstructiveAnalysis.regular_sequence.instZero, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.canonical_bound_pos: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.canonical_bound
+ConstructiveAnalysis.regular_sequence.canonical_bound_two_le: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.canonical_bound
+ConstructiveAnalysis.regular_sequence.equivalent_iff': ConstructiveAnalysis.regular_sequence, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.equivalent_iff: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.equiv, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.equivalent_refl: ConstructiveAnalysis.regular_sequence, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.equivalent_symm: ConstructiveAnalysis.regular_sequence, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.equivalent_trans: ConstructiveAnalysis.regular_sequence, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.ext: ConstructiveAnalysis.regular_sequence, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.fn_apply: ConstructiveAnalysis.regular_sequence, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.is_reg_seq: ConstructiveAnalysis.regular_sequence, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.le_of_forall_pos_le_add: Rat.instAdd
+ConstructiveAnalysis.regular_sequence.lim_zero_of_equiv: ConstructiveAnalysis.regular_sequence, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.max_val: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.max, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.mul_add_equiv: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.add, ConstructiveAnalysis.regular_sequence.mul, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.mul_assoc_equiv: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.mul, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.mul_comm_equiv: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.mul, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.mul_equiv_mul: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.mul, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.mul_inv_cancel_of_witness: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instOne, ConstructiveAnalysis.regular_sequence.inv_of_witness, ConstructiveAnalysis.regular_sequence.mul, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.mul_one_equiv: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instOne, ConstructiveAnalysis.regular_sequence.mul, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.mul_zero_equiv: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instZero, ConstructiveAnalysis.regular_sequence.mul, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.neg_add_cancel_equiv: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.add, ConstructiveAnalysis.regular_sequence.instZero, ConstructiveAnalysis.regular_sequence.neg, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.neg_apply: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instNeg, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.neg_lim_zero: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instNeg, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.non_neg.eventual: ConstructiveAnalysis.regular_sequence, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.non_neg_of_equiv: ConstructiveAnalysis.regular_sequence, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.one_mul_equiv: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instOne, ConstructiveAnalysis.regular_sequence.mul, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.pos_iff: ConstructiveAnalysis.regular_sequence, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.pos_of_equiv: ConstructiveAnalysis.regular_sequence, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.sub_apply: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instSub, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.sub_lim_zero: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instSub, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.zero_add: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instAdd, ConstructiveAnalysis.regular_sequence.instZero, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instSub
+ConstructiveAnalysis.regular_sequence.zero_add_equiv: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.add, ConstructiveAnalysis.regular_sequence.instZero, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
+ConstructiveAnalysis.regular_sequence.zero_mul_equiv: ConstructiveAnalysis.regular_sequence, ConstructiveAnalysis.regular_sequence.instZero, ConstructiveAnalysis.regular_sequence.mul, Rat.addGroup, Rat.instAdd, Rat.instLattice, Rat.instMul, Rat.instSub
